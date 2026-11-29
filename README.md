@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `NetHack-5.0.0_Released` (2026-05-02)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 
 ## Popularity
 
-- **Stars**: 4,008 · **Forks**: 656 · **Open issues**: 758 · **Contributors**: 81
+- **Stars**: 4,009 · **Forks**: 656 · **Open issues**: 759 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 266 · **Open PRs**: 45 · **Closed issues**: 656 · **Open issues**: 102 · **Commits**: 19963
+- **Releases**: 8 · **Merged PRs**: 266 · **Open PRs**: 46 · **Closed issues**: 656 · **Open issues**: 103 · **Commits**: 19964
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 2 | 2 | 6 | 2 | 115 |
-| last60d | 2026-09-29 | 0 | 3 | 3 | 13 | 6 | 224 |
-| 90d | 2026-08-30 | 0 | 9 | 7 | 19 | 7 | 275 |
-| last180d | 2026-06-01 | 0 | 72 | 13 | 32 | 20 | 836 |
-| 360d | 2025-12-03 | 1 | 98 | 18 | 67 | 27 | 1735 |
-| last720d | 2024-12-08 | 1 | 111 | 21 | 144 | 34 | 2589 |
+| 30d | 2026-10-30 | 0 | 2 | 3 | 5 | 3 | 84 |
+| last60d | 2026-09-30 | 0 | 3 | 4 | 13 | 7 | 180 |
+| 90d | 2026-08-31 | 0 | 8 | 8 | 19 | 8 | 267 |
+| last180d | 2026-06-02 | 0 | 72 | 14 | 32 | 21 | 757 |
+| 360d | 2025-12-04 | 1 | 98 | 19 | 67 | 28 | 1729 |
+| last720d | 2024-12-09 | 1 | 111 | 22 | 144 | 34 | 2586 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for NetHack lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T05:59:16Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T05:13:00Z._
