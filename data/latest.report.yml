@@ -7,7 +7,7 @@ about:
   latestVersion: "NetHack-5.0.0_Released"
   latestRelease: "NetHack-5.0.0_Released"
   latestPrerelease: "NetHack-3.7.0_WIP-2020-02-14"
-  collectedAt: 2026-12-03T23:23:23Z
+  collectedAt: 2026-12-04T12:37:45Z
 timeline:
   created: 2015-12-08
   lastCommit: 2026-12-03
@@ -20,7 +20,7 @@ popularity:
   fork: 657
   release: 8
   contributor: 82
-  pullRequest: 974
+  pullRequest: 975
   issue: 759
 language:
   C: 15555685
@@ -46,63 +46,63 @@ language:
 totalBytes: 17755824
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 5
-    openPR: 2
+    openPR: 3
     closedIssue: 5
     openIssue: 3
     commit: 115
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 5
-    openPR: 3
+    openPR: 4
     closedIssue: 12
     openIssue: 7
     commit: 211
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 11
-    openPR: 7
+    openPR: 8
     closedIssue: 18
     openIssue: 8
     commit: 298
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
-    mergedPR: 66
-    openPR: 13
+    mergedPR: 63
+    openPR: 14
     closedIssue: 32
     openIssue: 20
     commit: 788
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 1
     mergedPR: 101
-    openPR: 18
+    openPR: 19
     closedIssue: 67
     openIssue: 27
     commit: 1760
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 1
     mergedPR: 114
-    openPR: 21
-    closedIssue: 144
+    openPR: 22
+    closedIssue: 143
     openIssue: 33
-    commit: 2598
+    commit: 2595
 total:
   release: 8
   mergedPR: 269
-  openPR: 45
+  openPR: 46
   closedIssue: 657
   openIssue: 102
   commit: 19997
 ---
 path: /home/runner/.x-repo/github.com/NetHack/NetHack
-collectedAt: 2026-12-03T23:23:48Z
+collectedAt: 2026-12-04T12:38:12Z
 loc:
   C:
     code: 318628
