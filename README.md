@@ -14,11 +14,11 @@ x install NetHack
 
 ## Code insight
 
-Total: **416,867** lines of code across **770** files in the top 5 languages.
+Total: **416,871** lines of code across **770** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 318,677 | 57,807 | 39,859 | 346 |
+| C | 318,681 | 57,807 | 39,859 | 346 |
 | CHeader | 36,301 | 9,947 | 5,763 | 252 |
 | Lua | 15,937 | 2,400 | 1,454 | 141 |
 | Cpp | 14,057 | 2,827 | 1,950 | 28 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `NetHack-5.0.0_Released` (2026-05-02)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 271 · **Open PRs**: 46 · **Closed issues**: 657 · **Open issues**: 104 · **Commits**: 19999
+- **Releases**: 8 · **Merged PRs**: 272 · **Open PRs**: 45 · **Closed issues**: 657 · **Open issues**: 104 · **Commits**: 20004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 7 | 3 | 5 | 5 | 117 |
-| last60d | 2026-10-06 | 0 | 7 | 4 | 12 | 9 | 213 |
-| 90d | 2026-09-06 | 0 | 13 | 8 | 18 | 10 | 300 |
-| last180d | 2026-06-08 | 0 | 65 | 14 | 32 | 21 | 790 |
-| 360d | 2025-12-10 | 1 | 103 | 19 | 67 | 29 | 1762 |
-| last720d | 2024-12-15 | 1 | 116 | 22 | 141 | 35 | 2586 |
+| 30d | 2026-11-06 | 0 | 8 | 2 | 5 | 5 | 96 |
+| last60d | 2026-10-07 | 0 | 8 | 3 | 12 | 9 | 208 |
+| 90d | 2026-09-07 | 0 | 12 | 7 | 18 | 9 | 292 |
+| last180d | 2026-06-09 | 0 | 65 | 13 | 32 | 21 | 672 |
+| 360d | 2025-12-11 | 1 | 104 | 18 | 67 | 29 | 1763 |
+| last720d | 2024-12-16 | 1 | 117 | 21 | 141 | 35 | 2588 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for NetHack lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:45:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T05:29:34Z._
