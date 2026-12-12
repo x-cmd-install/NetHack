@@ -14,7 +14,7 @@ x install NetHack
 
 ## Code insight
 
-Total: **417,003** lines of code across **770** files in the top 5 languages.
+Total: **417,005** lines of code across **770** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `NetHack-5.0.0_Released` (2026-05-02)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 8 · **Merged PRs**: 277 · **Open PRs**: 45 · **Closed issues**: 660 · **Open issues**: 102 · **Commits**: 20050
+- **Releases**: 8 · **Merged PRs**: 279 · **Open PRs**: 50 · **Closed issues**: 660 · **Open issues**: 102 · **Commits**: 20062
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 11 | 3 | 7 | 4 | 144 |
-| last60d | 2026-10-12 | 0 | 12 | 4 | 13 | 7 | 256 |
-| 90d | 2026-09-12 | 0 | 17 | 7 | 19 | 8 | 340 |
-| last180d | 2026-06-14 | 0 | 60 | 13 | 34 | 19 | 720 |
-| 360d | 2025-12-16 | 1 | 109 | 18 | 70 | 27 | 1811 |
-| last720d | 2024-12-21 | 1 | 122 | 21 | 141 | 33 | 2609 |
+| 30d | 2026-11-12 | 0 | 13 | 8 | 6 | 4 | 154 |
+| last60d | 2026-10-13 | 0 | 14 | 9 | 12 | 6 | 266 |
+| 90d | 2026-09-13 | 0 | 19 | 12 | 18 | 8 | 350 |
+| last180d | 2026-06-15 | 0 | 62 | 18 | 34 | 19 | 730 |
+| 360d | 2025-12-17 | 1 | 111 | 23 | 70 | 27 | 1821 |
+| last720d | 2024-12-22 | 1 | 124 | 26 | 141 | 33 | 2613 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for NetHack lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:21:26Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:26:39Z._
