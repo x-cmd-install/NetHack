@@ -14,15 +14,25 @@ x install NetHack
 
 ## Code insight
 
-Total: **420,305** lines of code across **773** files in the top 5 languages.
+Total: **420,312** lines of code across **773** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 321,581 | 58,549 | 40,221 | 349 |
+| C | 321,588 | 58,558 | 40,220 | 349 |
 | CHeader | 36,383 | 9,976 | 5,769 | 252 |
 | Lua | 15,937 | 2,400 | 1,454 | 141 |
 | Cpp | 14,482 | 2,849 | 1,940 | 28 |
 | Html | 12,372 | 5 | 1,224 | 3 |
+
+## OpenSSF Scorecard
+
+Overall score: **4.3 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/29 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -32,26 +42,26 @@ Total: **420,305** lines of code across **773** files in the top 5 languages.
 ## Release
 
 - **Latest**: `NetHack-5.0.1_Release` (2026-12-23)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 4,069 · **Forks**: 672 · **Open issues**: 880 · **Contributors**: 86
+- **Stars**: 4,070 · **Forks**: 673 · **Open issues**: 881 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 313 · **Open PRs**: 55 · **Closed issues**: 716 · **Open issues**: 164 · **Commits**: 20295
+- **Releases**: 9 · **Merged PRs**: 314 · **Open PRs**: 54 · **Closed issues**: 718 · **Open issues**: 163 · **Commits**: 20303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 44 | 14 | 55 | 66 | 260 |
-| last60d | 2026-10-31 | 1 | 48 | 15 | 62 | 67 | 382 |
-| 90d | 2026-10-01 | 1 | 48 | 16 | 70 | 71 | 476 |
-| last180d | 2026-07-03 | 1 | 82 | 23 | 86 | 79 | 802 |
-| 360d | 2026-01-04 | 2 | 144 | 29 | 125 | 89 | 1996 |
-| last720d | 2025-01-09 | 2 | 157 | 32 | 188 | 94 | 2763 |
+| 30d | 2026-12-01 | 1 | 45 | 13 | 57 | 65 | 266 |
+| last60d | 2026-11-01 | 1 | 49 | 14 | 64 | 66 | 388 |
+| 90d | 2026-10-02 | 1 | 49 | 15 | 72 | 70 | 482 |
+| last180d | 2026-07-04 | 1 | 83 | 21 | 86 | 77 | 808 |
+| 360d | 2026-01-05 | 2 | 145 | 28 | 127 | 87 | 2002 |
+| last720d | 2025-01-10 | 2 | 158 | 31 | 189 | 93 | 2769 |
 
 ## Improve this data
 
@@ -62,4 +72,4 @@ Install metadata for NetHack lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T04:41:53Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T04:47:17Z._
