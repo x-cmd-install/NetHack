@@ -2,34 +2,34 @@ about:
   description: "Official NetHack Git Repository"
   license: NOASSERTION
   homepage: 
-  head: 6ed56de
+  head: 14400d0
   archived: false
   latestVersion: "NetHack-5.0.1_Release"
   latestRelease: "NetHack-5.0.1_Release"
   latestPrerelease: "NetHack-3.7.0_WIP-2020-02-14"
-  collectedAt: 2027-01-01T05:02:48Z
+  collectedAt: 2027-01-02T04:36:40Z
 timeline:
   created: 2015-12-08
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-23
   lastRelease: 2026-12-23
   lastPrerelease: 2020-02-14
 popularity:
-  star: 4074
+  star: 4076
   watcher: 104
-  fork: 674
+  fork: 676
   release: 9
   contributor: 86
-  pullRequest: 1035
-  issue: 883
+  pullRequest: 1038
+  issue: 884
 language:
-  C: 15707647
+  C: 15708446
   Lua: 703080
   C++: 659488
   HTML: 416257
   Perl: 87936
   Rez: 86001
-  Makefile: 83453
+  Makefile: 83545
   Python: 46787
   DIGITAL Command Language: 37206
   Shell: 36806
@@ -43,74 +43,74 @@ language:
   GAP: 987
   sed: 982
   R: 421
-totalBytes: 17918585
+totalBytes: 17919476
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 43
-    openPR: 14
-    closedIssue: 58
-    openIssue: 66
-    commit: 271
-  last60d:
-    since: 2026-11-02
-    release: 1
-    mergedPR: 49
+    mergedPR: 45
     openPR: 15
-    closedIssue: 65
-    openIssue: 67
-    commit: 393
-  last90d:
-    since: 2026-10-03
+    closedIssue: 61
+    openIssue: 64
+    commit: 281
+  last60d:
+    since: 2026-11-03
     release: 1
-    mergedPR: 49
+    mergedPR: 51
     openPR: 16
-    closedIssue: 72
-    openIssue: 71
-    commit: 487
-  last180d:
-    since: 2026-07-05
+    closedIssue: 68
+    openIssue: 65
+    commit: 403
+  last90d:
+    since: 2026-10-04
     release: 1
-    mergedPR: 82
-    openPR: 22
-    closedIssue: 87
-    openIssue: 78
-    commit: 813
+    mergedPR: 51
+    openPR: 17
+    closedIssue: 75
+    openIssue: 69
+    commit: 497
+  last180d:
+    since: 2026-07-06
+    release: 1
+    mergedPR: 84
+    openPR: 23
+    closedIssue: 90
+    openIssue: 76
+    commit: 823
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 2
-    mergedPR: 145
-    openPR: 29
-    closedIssue: 128
-    openIssue: 88
-    commit: 2007
+    mergedPR: 147
+    openPR: 30
+    closedIssue: 131
+    openIssue: 86
+    commit: 2017
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 2
-    mergedPR: 158
-    openPR: 32
-    closedIssue: 190
-    openIssue: 94
-    commit: 2768
+    mergedPR: 159
+    openPR: 33
+    closedIssue: 193
+    openIssue: 92
+    commit: 2780
 total:
   release: 9
-  mergedPR: 314
-  openPR: 55
-  closedIssue: 719
-  openIssue: 164
-  commit: 20308
+  mergedPR: 316
+  openPR: 56
+  closedIssue: 722
+  openIssue: 162
+  commit: 20323
 ---
 path: /home/runner/.x-repo/github.com/NetHack/NetHack
-collectedAt: 2027-01-01T05:03:14Z
+collectedAt: 2027-01-02T04:37:09Z
 loc:
   C:
-    code: 321600
-    comments: 58560
+    code: 321607
+    comments: 58562
     blanks: 40221
     files: 349
   CHeader:
-    code: 36383
+    code: 36384
     comments: 9976
     blanks: 5769
     files: 252
@@ -135,9 +135,9 @@ loc:
     blanks: 537
     files: 1
   VisualStudioProject:
-    code: 3082
+    code: 3090
     comments: 4
-    blanks: 1
+    blanks: 0
     files: 18
   R:
     code: 2248
@@ -236,12 +236,12 @@ loc:
     files: 7
   Text:
     code: 0
-    comments: 50780
-    blanks: 4184
+    comments: 50785
+    blanks: 4185
     files: 76
 total:
-  code: 420324
-  comments: 127718
+  code: 420340
+  comments: 127725
   blanks: 57209
   files: 964
 ---
